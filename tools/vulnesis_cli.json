@@ -19,8 +19,7 @@
     ],
     "functions": [
       "ANALYSIS",
-      "TRANSFORM",
-      "AUTHOR"
+      "TRANSFORM"
     ],
     "analysis": [
       "SECURITY_VULNERABILITIES",
