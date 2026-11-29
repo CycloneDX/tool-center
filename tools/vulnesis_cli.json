@@ -6,7 +6,7 @@
     "publisher": "Vulnesis",
     "description": "A vulnerability scanner for CBOM, AIBOM, SAST, IaC, container images, malware IOCs, and SCA/licenses of software ecosystems. Works with most well-known package manager manifests and supports CycloneDX for xBOM and VEX, SPDX Licenses, and OpenVEX.",
     "repository_url": "https://github.com/Vulnesis/cli",
-    "website_url": "https://docs.vulnes.is/sbom/author/overview/",
+    "website_url": "https://docs.vulnes.is/cli/",
     "capabilities": [
       "SBOM",
       "VDR/VEX",
