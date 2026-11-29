@@ -1,0 +1,46 @@
+{
+    "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+    "specVersion": "2.0",
+    "tool": {
+        "name": "SBOM Signal",
+        "publisher": "SBOM Signal",
+        "description": "Free browser tools: check a CycloneDX or SPDX JSON SBOM, or a lockfile, against the CISA KEV and ENISA EUVD exploited lists (via OSV.dev), with a draft CRA early warning; and make a CycloneDX 1.6 SBOM from a lockfile.",
+        "website_url": "https://sbomsignal.com/tools/",
+        "capabilities": [
+            "SBOM"
+        ],
+        "functions": [
+            "ANALYSIS"
+        ],
+        "analysis": [
+            "SECURITY_VULNERABILITIES"
+        ],
+        "packaging": [
+            "APPLICATION"
+        ],
+        "lifecycle": [
+            "PRE-BUILD",
+            "POST-BUILD"
+        ],
+        "supportedStandards": [
+            "CYCLONEDX",
+            "SPDX",
+            "PACKAGE_URL"
+        ],
+        "cycloneDxVersion": [
+            "CYCLONEDX_V1.6",
+            "CYCLONEDX_V1.5"
+        ],
+        "supportedLanguages": [
+            ".NET",
+            "GO",
+            "JAVA",
+            "JAVASCRIPT/TYPESCRIPT",
+            "NODE.JS",
+            "PHP",
+            "PYTHON",
+            "RUBY",
+            "RUST"
+        ]
+    }
+}
