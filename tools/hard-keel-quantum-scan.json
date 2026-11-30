@@ -9,7 +9,7 @@
     "website_url": "https://hardkeel.com/quantum-scan/",
     "capabilities": ["CBOM"],
     "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
-    "functions": ["AUTHOR", "ANALYSIS"],
+    "functions": ["ANALYSIS"],
     "analysis": ["SECURITY_VULNERABILITIES", "POLICY_EVALUATION"],
     "packaging": ["COMMAND_LINE_UTILITY", "GITHUB_ACTION"],
     "platform": ["LINUX", "MAC", "WINDOWS"],
