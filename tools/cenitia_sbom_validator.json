@@ -4,7 +4,7 @@
   "tool": {
     "name": "Cenitia SBOM Validator",
     "publisher": "Inovasense s.r.o.",
-    "description": "Free browser-based checker for CycloneDX and SPDX files. Validates JSON against the format schema and compares the content with BSI TR-03183-2 and the 2026 CISA minimum elements. Files are not uploaded. No signup.",
+    "description": "Browser-based checker for CycloneDX and SPDX files. Validates JSON against the format schema and compares the content with BSI TR-03183-2 and the 2026 CISA minimum elements. Files are not uploaded. No signup.",
     "website_url": "https://cenitia.com/tools/sbom-validator",
     "capabilities": [
       "SBOM"
