@@ -3,8 +3,8 @@
   "specVersion": "2.0",
   "tool": {
     "name": "Secupipe",
-    "publisher": "Konstantin Kauz Cloud Solutions Ltd",
-    "description": "Hosted SBOM monitoring for CRA and NIS2: ingests CycloneDX and SPDX SBOMs per release from CI, continuously matches them against OSV, EPSS and CISA KEV, records VEX decisions, tracks CRA reporting deadlines and opens fix pull requests. Includes a free online SBOM check without sign-up.",
+    "publisher": "eCloud Systems LLC",
+    "description": "Hosted SBOM monitoring for CRA and NIS2: ingests CycloneDX and SPDX SBOMs from CI, matches them against OSV, EPSS and CISA KEV, records VEX decisions, tracks CRA reporting deadlines and opens fix pull requests. Free online SBOM check without sign-up.",
     "website_url": "https://secupipe.com/en/",
     "capabilities": [
       "SBOM",
