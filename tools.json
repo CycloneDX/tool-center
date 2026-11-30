@@ -1,7 +1,7 @@
 {
   "$schema": "https://cyclonedx.org/schema/tool-center-v2.schema.json",
   "specVersion": "2.0",
-  "last_updated": "2026-11-30T15:33:05Z",
+  "last_updated": "2026-11-30T15:35:05Z",
   "license": {
     "id": "CC-BY-SA-4.0",
     "name": "Creative Commons Attribution-ShareAlike 4.0 International",
@@ -7966,6 +7966,58 @@
       "_fromFile": "fwsbom.json"
     },
     {
+      "name": "GeekWala",
+      "publisher": "GeekWala",
+      "description": "Free web tools that generate CycloneDX 1.6 SBOMs from lockfiles in 8 ecosystems, check CycloneDX/SPDX SBOMs and report licenses. Its MCP server scans SBOMs for known vulnerabilities, ranked by CISA KEV and EPSS.",
+      "website_url": "https://www.geekwala.com/tools/sbom-generator",
+      "capabilities": [
+        "SBOM"
+      ],
+      "availability": [
+        "FREEMIUM"
+      ],
+      "functions": [
+        "ANALYSIS"
+      ],
+      "analysis": [
+        "SECURITY_VULNERABILITIES",
+        "LICENSE_REPORTING"
+      ],
+      "packaging": [
+        "APPLICATION"
+      ],
+      "platform": [
+        "LINUX",
+        "MAC",
+        "WINDOWS"
+      ],
+      "lifecycle": [
+        "PRE-BUILD",
+        "POST-BUILD",
+        "OPERATIONS"
+      ],
+      "supportedStandards": [
+        "CYCLONEDX",
+        "SPDX",
+        "PACKAGE_URL"
+      ],
+      "cycloneDxVersion": [
+        "CYCLONEDX_V1.6"
+      ],
+      "supportedLanguages": [
+        ".NET",
+        "GO",
+        "JAVA",
+        "JAVASCRIPT/TYPESCRIPT",
+        "NODE.JS",
+        "PHP",
+        "PYTHON",
+        "RUBY",
+        "RUST"
+      ],
+      "_fromFile": "geekwala.json"
+    },
+    {
       "name": "Gemnasium",
       "publisher": "GitLab",
       "description": "Dependency scanning analyzer that uses the GitLab Advisory Database to detect vulnerabilities in project dependencies and generates CycloneDX SBOMs.",
@@ -8826,6 +8878,51 @@
       ],
       "supportedLanguages": [],
       "_fromFile": "jupiterone.json"
+    },
+    {
+      "name": "k8s-aibom",
+      "publisher": "Google Cloud",
+      "description": "Unprivileged Kubernetes controller that inventories the AI workloads in a cluster and emits one CycloneDX 1.6 ML-BOM per workload, with an evidence locator and confidence tier on every attribute and Sigstore verification of model signature claims.",
+      "repository_url": "https://github.com/GoogleCloudPlatform/k8s-aibom",
+      "website_url": "https://googlecloudplatform.github.io/k8s-aibom/",
+      "capabilities": [
+        "AI/ML-BOM",
+        "SBOM"
+      ],
+      "availability": [
+        "OPEN_SOURCE",
+        "OSI_APPROVED"
+      ],
+      "functions": [
+        "ANALYSIS",
+        "DISTRIBUTE"
+      ],
+      "analysis": [
+        "RESOURCE_REPORTING"
+      ],
+      "packaging": [
+        "APPLICATION",
+        "CONTAINER_IMAGE",
+        "COMMAND_LINE_UTILITY"
+      ],
+      "library": [
+        "GO"
+      ],
+      "platform": [
+        "LINUX"
+      ],
+      "lifecycle": [
+        "OPERATIONS"
+      ],
+      "supportedStandards": [
+        "CYCLONEDX",
+        "PACKAGE_URL",
+        "SLSA"
+      ],
+      "cycloneDxVersion": [
+        "CYCLONEDX_V1.6"
+      ],
+      "_fromFile": "k8s-aibom.json"
     },
     {
       "name": "kbom - Kubernetes Bill of Materials powered by KSOC",
