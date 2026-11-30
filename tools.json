@@ -1,7 +1,7 @@
 {
   "$schema": "https://cyclonedx.org/schema/tool-center-v2.schema.json",
   "specVersion": "2.0",
-  "last_updated": "2026-11-30T16:04:00Z",
+  "last_updated": "2026-11-30T16:19:29Z",
   "license": {
     "id": "CC-BY-SA-4.0",
     "name": "Creative Commons Attribution-ShareAlike 4.0 International",
@@ -2801,10 +2801,12 @@
     {
       "name": "CipherMap",
       "publisher": "Ciphermap Technologies LLC",
-      "description": "Offline zero-egress 12-language post-quantum cryptography (PQC) scanner and CycloneDX 1.6 CBOM generator with composite Ed25519 + ML-DSA-65 provenance, NIST FIPS 203/204/205 & CNSA 2.0 policy gates, and local MCP referee.",
+      "description": "Offline zero-egress 12-language PQC scanner, CycloneDX 1.6 & 1.7 (ECMA-424) CBOM generator, and 1.4-1.6 to 1.7 upgrader with composite Ed25519 + ML-DSA-65 SLSA provenance, NIST FIPS 203/204/205 & CNSA 2.0 gates, and local MCP referee.",
+      "repository_url": "https://github.com/Ciphermap-io/ciphermap-action",
       "website_url": "https://www.ciphermap.io",
       "capabilities": [
-        "CBOM"
+        "CBOM",
+        "VDR/VEX"
       ],
       "availability": [
         "FREEMIUM",
@@ -2813,13 +2815,20 @@
       ],
       "functions": [
         "ANALYSIS",
-        "SIGNING/NOTARY"
+        "SIGNING/NOTARY",
+        "TRANSFORM"
       ],
       "analysis": [
-        "POLICY_EVALUATION"
+        "POLICY_EVALUATION",
+        "SECURITY_VULNERABILITIES"
+      ],
+      "transform": [
+        "BOM_VERSION"
       ],
       "packaging": [
-        "COMMAND_LINE_UTILITY"
+        "COMMAND_LINE_UTILITY",
+        "GITHUB_ACTION",
+        "GITLAB_CI_TEMPLATE"
       ],
       "platform": [
         "LINUX",
@@ -2829,13 +2838,17 @@
       "lifecycle": [
         "PRE-BUILD",
         "BUILD",
-        "POST-BUILD"
+        "POST-BUILD",
+        "DISCOVERY"
       ],
       "supportedStandards": [
         "CYCLONEDX",
-        "PACKAGE_URL"
+        "PACKAGE_URL",
+        "SLSA",
+        "SPDX"
       ],
       "cycloneDxVersion": [
+        "CYCLONEDX_V1.7",
         "CYCLONEDX_V1.6"
       ],
       "supportedLanguages": [
