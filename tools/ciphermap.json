@@ -4,7 +4,7 @@
   "tool": {
     "name": "CipherMap",
     "publisher": "Ciphermap Technologies LLC",
-    "description": "Offline zero-egress 12-language PQC scanner and CycloneDX 1.6 & 1.7 (ECMA-424) CBOM generator with composite Ed25519 + ML-DSA-65 SLSA provenance, NIST FIPS 203/204/205 & CNSA 2.0 gates, and local 11-tool MCP referee.",
+    "description": "Offline zero-egress 12-language PQC scanner, CycloneDX 1.6 & 1.7 (ECMA-424) CBOM generator, and 1.4-1.6 to 1.7 upgrader with composite Ed25519 + ML-DSA-65 SLSA provenance, NIST FIPS 203/204/205 & CNSA 2.0 gates, and local MCP referee.",
     "repository_url": "https://github.com/Ciphermap-io/ciphermap-action",
     "website_url": "https://www.ciphermap.io",
     "capabilities": [
@@ -18,7 +18,6 @@
     ],
     "functions": [
       "ANALYSIS",
-      "AUTHOR",
       "SIGNING/NOTARY",
       "TRANSFORM"
     ],
@@ -27,7 +26,6 @@
       "SECURITY_VULNERABILITIES"
     ],
     "transform": [
-      "BOM_STANDARD",
       "BOM_VERSION"
     ],
     "packaging": [
