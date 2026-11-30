@@ -4,7 +4,7 @@
     "tool": {
         "name": "SBOM Signal",
         "publisher": "SBOM Signal",
-        "description": "Free browser tools: check a CycloneDX or SPDX JSON SBOM, or a lockfile, against the CISA KEV and ENISA EUVD exploited lists (via OSV.dev), with a draft CRA early warning; and make a CycloneDX 1.6 SBOM from a lockfile.",
+        "description": "Check a CycloneDX or SPDX JSON SBOM, or a lockfile, against the CISA KEV and ENISA EUVD exploited lists (via OSV.dev), with a draft CRA early warning; and make a CycloneDX 1.6 SBOM from a lockfile.",
         "website_url": "https://sbomsignal.com/tools/",
         "capabilities": [
             "SBOM"
