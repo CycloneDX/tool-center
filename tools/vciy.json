@@ -21,7 +21,6 @@
     "description": "Bitemporal CVE intelligence and CycloneDX VEX audit platform that checks VEX claims against CISA KEV, NVD, and EPSS receipts, flags missing signer attribution, and mints immutable decision records.",
     "functions": [
       "ANALYSIS",
-      "AUTHOR",
       "DISTRIBUTE"
     ],
     "lifecycle": [
