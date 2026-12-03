@@ -1,0 +1,20 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Ianus",
+    "publisher": "Ferdinando Giordano",
+    "description": "C99 scanner that inventories quantum-vulnerable cryptography in C/C++ source and ELF/Mach-O binaries, tells hybrid from standalone ML-KEM, and emits a CycloneDX 1.6 CBOM, SARIF and JSON. No dependencies.",
+    "repository_url": "https://github.com/Nagi77s/Ianus",
+    "website_url": "https://github.com/Nagi77s/Ianus#readme",
+    "capabilities": ["CBOM"],
+    "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["ANALYSIS"],
+    "packaging": ["COMMAND_LINE_UTILITY"],
+    "platform": ["LINUX", "MAC"],
+    "lifecycle": ["PRE-BUILD", "POST-BUILD"],
+    "supportedStandards": ["CYCLONEDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.6"],
+    "supportedLanguages": ["C/C++"]
+  }
+}
