@@ -3,28 +3,31 @@
   "specVersion": "2.0",
   "tool": {
     "name": "SonarQube Advanced Security",
-    "publisher": "Sonar",
-    "description": "Secure your entire codebase\u2014first-party, third-party, and everything in between. Seamlessly integrated into your workflow, SonarQube detects and fixes vulnerabilities, ensures license compliance, and generates Software Bills of Materials",
+    "publisher": "SonarSource Sàrl",
+    "description": "Application security solution that secures first-party code, open source dependencies, and container images. Detects vulnerabilities, malicious packages, and license risks, and exports SBOMs in CycloneDX and SPDX formats, alongside CycloneDX CBOMs.",
     "website_url": "https://sonarsource.com/solutions/security",
     "capabilities": [
       "SBOM",
-      "CDXA"
+      "CBOM",
+      "CDXA",
+      "VDR/VEX"
     ],
     "availability": [
       "COMMERCIAL_LICENSE",
       "SUBSCRIPTION"
     ],
     "functions": [
+      "ANALYSIS",
       "PACKAGE_MANAGER_INTEGRATION"
     ],
     "analysis": [
       "LICENSE_REPORTING",
-      "OUTDATED_COMPONENTS",
       "POLICY_EVALUATION",
       "SECURITY_VULNERABILITIES"
     ],
     "transform": [
       "BOM_STANDARD",
+      "BOM_SERIALIZATION_FORMAT",
       "BOM_VERSION"
     ],
     "packaging": [
@@ -56,19 +59,23 @@
       "SPDX"
     ],
     "cycloneDxVersion": [
-      "CYCLONEDX_V1.6"
+      "CYCLONEDX_V1.6",
+      "CYCLONEDX_V1.7"
     ],
     "supportedLanguages": [
+      "C/C++",
       ".NET",
       "GO",
       "JAVA",
       "JAVASCRIPT/TYPESCRIPT",
       "KOTLIN",
       "NODE.JS",
+      "PHP",
       "PYTHON",
       "RUBY",
       "RUST",
-      "SCALA"
+      "SCALA",
+      "SWIFT"
     ]
   }
 }
