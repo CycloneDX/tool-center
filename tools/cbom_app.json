@@ -1,0 +1,16 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "cbom.app",
+    "publisher": "opencbom",
+    "description": "Browser-based checker for CycloneDX CBOM files. Checks completeness against the 1.6 specification, marks quantum-vulnerable and weak algorithms, and compares two files. The file never leaves the browser.",
+    "website_url": "https://cbom.app",
+    "capabilities": ["CBOM"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["POLICY_EVALUATION"],
+    "packaging": ["APPLICATION"],
+    "supportedStandards": ["CYCLONEDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.6"]
+  }
+}

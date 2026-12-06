@@ -1,0 +1,17 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "opencbom",
+    "publisher": "opencbom",
+    "description": "Open registry of CycloneDX CBOMs for open-source packages on PyPI, Maven and npm. Each release is scanned from source and published with scanner version, date and source hash. Free lookup, JSON API and README badges.",
+    "repository_url": "https://github.com/opencbom/opencbom",
+    "website_url": "https://opencbom.com",
+    "capabilities": ["CBOM"],
+    "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["DISTRIBUTE", "ANALYSIS"],
+    "packaging": ["APPLICATION"],
+    "supportedStandards": ["CYCLONEDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.6"]
+  }
+}
