@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Xbomly",
+    "publisher": "Xbomly",
+    "description": "Free local scanner that inventories cryptography in code, configs, keys, certificates, binaries, images and live TLS servers. Writes CycloneDX 1.6 CBOM, SBOM, AI/ML-BOM and HBOM files, plus PCI DSS 12.3.3 evidence.",
+    "website_url": "https://xbomly.com",
+    "repository_url": "https://github.com/Cbomly/xbomly",
+    "capabilities": [
+      "CBOM",
+      "SBOM",
+      "AI/ML-BOM",
+      "HBOM"
+    ],
+    "functions": [
+      "ANALYSIS",
+      "AUTHOR",
+      "TRANSFORM"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION",
+      "SECURITY_VULNERABILITIES"
+    ],
+    "transform": [
+      "BOM_STANDARD"
+    ],
+    "packaging": [
+      "APPLICATION",
+      "COMMAND_LINE_UTILITY",
+      "GITHUB_ACTION"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "BUILD",
+      "POST-BUILD",
+      "OPERATIONS",
+      "DISCOVERY"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "PACKAGE_URL",
+      "CPE"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "C/C++",
+      ".NET",
+      "ERLANG_ELIXIR",
+      "GO",
+      "JAVA",
+      "JAVASCRIPT/TYPESCRIPT",
+      "KOTLIN",
+      "PHP",
+      "PYTHON",
+      "RUBY",
+      "RUST",
+      "SCALA",
+      "SWIFT"
+    ]
+  }
+}
