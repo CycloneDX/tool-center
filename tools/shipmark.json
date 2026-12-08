@@ -14,8 +14,8 @@
       "FREEMIUM"
     ],
     "functions": [
-      "AUTHOR",
-      "ANALYSIS"
+      "ANALYSIS",
+      "PACKAGE_MANAGER_INTEGRATION"
     ],
     "analysis": [
       "SECURITY_VULNERABILITIES"

@@ -9,7 +9,7 @@
     "website_url": "https://github.com/marketplace/actions/shipmark-sbom-for-mobile-apps",
     "capabilities": ["SBOM", "VDR/VEX"],
     "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
-    "functions": ["AUTHOR", "ANALYSIS"],
+    "functions": ["ANALYSIS", "PACKAGE_MANAGER_INTEGRATION"],
     "analysis": ["SECURITY_VULNERABILITIES"],
     "packaging": ["GITHUB_ACTION"],
     "platform": ["LINUX", "MAC", "WINDOWS"],
