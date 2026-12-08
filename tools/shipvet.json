@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "shipvet",
+    "publisher": "Shipvet Labs",
+    "description": "Zero-dependency local-first pre-flight security, 7-ecosystem slopsquatting, copyleft license compliance (GPL/AGPL/SSPL/LGPL), and CycloneDX 1.5 JSON SBOM generator supporting package-lock.json, pnpm-lock.yaml, yarn.lock, pyproject.toml, Cargo.toml, and go.mod via CLI, GitHub Action, GHCR container, and 10-tool read-only MCP server.",
+    "repository_url": "https://github.com/bradley0710/shipvet",
+    "website_url": "https://bradley0710.github.io/shipvet/",
+    "capabilities": [
+      "SBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "FREEMIUM",
+      "COMMERCIAL_LICENSE"
+    ],
+    "functions": [
+      "PACKAGE_MANAGER_INTEGRATION"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "CONTAINER_IMAGE",
+      "GITHUB_ACTION"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "PRE-BUILD",
+      "BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "PACKAGE_URL",
+      "SPDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.5"
+    ],
+    "supportedLanguages": [
+      "GO",
+      "JAVA",
+      "JAVASCRIPT/TYPESCRIPT",
+      "NODE.JS",
+      "PHP",
+      "PYTHON",
+      "RUBY",
+      "RUST"
+    ]
+  }
+}
