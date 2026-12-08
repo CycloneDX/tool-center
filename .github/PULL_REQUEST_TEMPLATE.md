@@ -13,11 +13,14 @@ the following categories:
 if all other typos in the same file are also fixed with the same PR.
 
 🚫 If you fail to provide any _Description_ below, your PR will be considered spam.
-If you do not correctly check the _Claims_ box below, your PR will not be merged.
+
+🚫 If the _Tool Claims_ you check below do not match the tool data in your PR,
+or lack the requested details, your PR will not be merged.
 
 🚫 If you do not check one of the _AI Tool Disclosure_ boxes below, your PR will
-not be merged. If you used AI tools to assist you in writing code, but fail to
-provide the required disclosure, your PR will not be merged.
+not be merged. If you used AI tools to assist you with any part of this
+contribution (including this PR description), but fail to provide the required
+disclosure, your PR will not be merged.
 
 🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅🔅-->
 
@@ -30,6 +33,8 @@ Include relevant motivation and context.
 ### Tool Claims
 
 <!--
+If your PR does not add or modify a tool description, delete this entire section.
+
 Tool descriptions must follow the schema:
 https://github.com/CycloneDX/tool-center/blob/main/schemas/tool.schema.json
 Each enum has a corresponding `meta:enum` describing the meaning of the value.
@@ -41,25 +46,33 @@ reasoning if the claim does not apply.
 
 #### Availability
 
-- [ ] The tool claims the availability `OPEN_SOURCE`
-  <!-- OPEN_SOURCE - Freely available under an open-source license. -->
+- [ ] The tool claims the availability `OPEN_SOURCE`  
+  > Freely available under an open-source license.
   - [ ] The respective `repository_url` is present and correct
-- [ ] The tool claims the availability `OSI_APPROVED`
-  <!-- OSI_APPROVED - The tool is licensed under an OSI-approved open-source license. -->
-  - License: `[e.g. MIT, Apache-2.0, CC BY-NC-ND]`
+- [ ] The tool claims the availability `OSI_APPROVED`  
+  > The tool is licensed under an OSI-approved open-source license.
+  - License (SPDX ID): `[e.g. MIT, Apache-2.0, GPL-3.0-or-later]`
+  - Evidence: `[Direct link to the tool's license file]`
 
 #### Functions
 
-- [ ] The tool claims the function `AUTHOR`
-  <!-- AUTHOR - Tools that human authors can use to create CycloneDX BOMs. -->
-  <!-- Read this first: https://github.com/CycloneDX/tool-center/issues/130 -->
+- [ ] The tool claims the function `AUTHOR`  
+  > Tools that human authors can use to create CycloneDX BOMs.
+  <!--
+  Authoring is a manual task: the human is the actor. Tools that generate BOMs
+  automatically do not qualify, even with a human in the loop.
+  Read this first: https://github.com/CycloneDX/tool-center/issues/130
+  -->
   - Reasoning: `[Describe specific CycloneDX authoring capabilities]`
+  - Evidence: `[Link to documentation or README section showing this capability]`
 - [ ] The tool claims the function `TRANSFORM`
-  <!-- TRANSFORM - Tools that transform CycloneDX into other formats or transform other formats into CycloneDX. -->
+  > Tools that transform CycloneDX into other formats or transform other formats into CycloneDX.
   - Reasoning: `[Describe specific transformation capabilities]`
+  - Evidence: `[Link to documentation or README section showing this capability]`
 - [ ] The tool claims the function `ANALYSIS`
-  <!-- ANALYSIS - Tools that can analyze CycloneDX BOMs. -->
+  > Tools that can analyze CycloneDX BOMs.
   - Reasoning: `[Describe specific analysis capabilities]`
+  - Evidence: `[Link to documentation or README section showing this capability]`
 
 ### AI Tool Disclosure
 
