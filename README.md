@@ -20,7 +20,7 @@ Contributions are welcome! If you know of a tool, product, or service related to
 Creating/editing a file in the `tools/` folder manually can be complicated. An alternative is to use
 [MetaConfigurator](https://www.metaconfigurator.org?schema=https://raw.githubusercontent.com/CycloneDX/tool-center/refs/heads/main/schemas/tool.schema.json&settings=https://raw.githubusercontent.com/CycloneDX/tool-center/refs/heads/main/metaConfiguratorSettings.json) to make changes then download the edited data.
 
-Pull requests descriptions shall follow [our PR template](.github/PULL_REQUEST_TEMPLATE.md).
+Pull request descriptions shall follow [our PR template](.github/PULL_REQUEST_TEMPLATE.md).
 
 ## Community & Support
 
