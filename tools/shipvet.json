@@ -12,13 +12,11 @@
     ],
     "availability": [
       "OPEN_SOURCE",
-      "OSI_APPROVED",
       "FREEMIUM",
       "COMMERCIAL_LICENSE"
     ],
     "functions": [
-      "ANALYSIS",
-      "AUTHOR"
+      "ANALYSIS"
     ],
     "analysis": [
       "LICENSE_REPORTING",
