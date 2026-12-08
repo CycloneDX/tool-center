@@ -9,7 +9,6 @@
     "website_url": "https://github.com/Nagi77s/Ianus#readme",
     "capabilities": ["CBOM"],
     "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
-    "functions": ["ANALYSIS"],
     "packaging": ["COMMAND_LINE_UTILITY"],
     "platform": ["LINUX", "MAC"],
     "lifecycle": ["PRE-BUILD", "POST-BUILD"],
