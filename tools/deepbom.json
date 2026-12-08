@@ -10,9 +10,6 @@
         "capabilities": [
             "AI/ML-BOM"
         ],
-        "functions": [
-            "AUTHOR"
-        ],
         "packaging": [
             "APPLICATION",
             "COMMAND_LINE_UTILITY"
