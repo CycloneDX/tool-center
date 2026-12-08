@@ -16,12 +16,7 @@
       "COMMERCIAL_LICENSE"
     ],
     "functions": [
-      "ANALYSIS"
-    ],
-    "analysis": [
-      "LICENSE_REPORTING",
-      "POLICY_EVALUATION",
-      "SECURITY_VULNERABILITIES"
+      "PACKAGE_MANAGER_INTEGRATION"
     ],
     "packaging": [
       "COMMAND_LINE_UTILITY",
@@ -35,8 +30,7 @@
     ],
     "lifecycle": [
       "PRE-BUILD",
-      "BUILD",
-      "DISCOVERY"
+      "BUILD"
     ],
     "supportedStandards": [
       "CYCLONEDX",
