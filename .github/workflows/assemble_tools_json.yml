@@ -102,6 +102,6 @@ jobs:
 
   publish:
     needs: [push-back]
-    uses: ./.github/workflows/publish_toolcenter.yml
+    uses: $/.github/workflows/publish_toolcenter.yml
     secrets:
       CLOUDFLARE_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
