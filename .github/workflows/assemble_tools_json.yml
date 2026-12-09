@@ -12,7 +12,9 @@ on:
 permissions: { }
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  # Reusable workflows inherit github.workflow from the caller.
+  # Prefix the group to avoid cancelling the caller.
+  group: assemble-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -104,8 +106,6 @@ jobs:
     name: deploy
     needs:
       - push-back
-    runs-on: ubuntu-latest
-    steps:
-      - name: Trigger Cloudflare Deploy Hook
-        run: curl -X POST '${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}'
-
+    uses: $/.github/workflows/publish_toolcenter.yml
+    secrets:
+      CLOUDFLARE_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
