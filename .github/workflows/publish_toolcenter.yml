@@ -16,7 +16,8 @@ on:
 permissions: { }
 
 concurrency:
-  # group needs a prefix here, since the workflow might be triggered by `workflow_call` which would make it use the original
+  # Reusable workflows inherit github.workflow from the caller.
+  # Prefix the group to avoid cancelling the caller.
   group: publish-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
