@@ -1,0 +1,33 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Kova",
+    "publisher": "Kova Contributors",
+    "description": "Kova observes cryptographic operations in running Java, Node.js, Python and Go applications and exports a CycloneDX 1.6 CBOM with the algorithms, key sizes and negotiated TLS parameters it observes.",
+    "repository_url": "https://github.com/javixeneize/kova",
+    "website_url": "https://github.com/javixeneize/kova/blob/v0.4.0/docs/cbom.md",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "lifecycle": [
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "JAVA",
+      "NODE.JS",
+      "PYTHON",
+      "GO"
+    ]
+  }
+}
