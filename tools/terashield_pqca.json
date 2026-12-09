@@ -1,0 +1,41 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "PQCA (Post-Quantum Cryptographic Analyzer)",
+    "publisher": "Terashield Technologies Corp",
+    "description": "On-premises, air-gap capable cryptographic discovery and post-quantum readiness platform. Scores classical and quantum risk, plans the migration and exports network and certificate evidence as a schema-checked CycloneDX 1.7 or 1.6 CBOM.",
+    "website_url": "https://terashieldtech.com/platforms/pqca",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "COMMERCIAL_LICENSE"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "APPLICATION",
+      "CONTAINER_IMAGE"
+    ],
+    "platform": [
+      "WINDOWS",
+      "LINUX"
+    ],
+    "lifecycle": [
+      "DISCOVERY",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.7",
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
