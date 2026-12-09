@@ -17,6 +17,9 @@
     "functions": [
       "ANALYSIS"
     ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
     "packaging": [
       "COMMAND_LINE_UTILITY"
     ],
