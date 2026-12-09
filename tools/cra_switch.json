@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "CRA-Switch",
+    "publisher": "The Peripety Company, LLC",
+    "description": "EU Cyber Resilience Act (CRA) Article 14 platform, CLI, GitHub Action, and MCP server: generates CycloneDX 1.6 SBOMs and dependency-level CBOMs, triages against CISA KEV/ENISA EUVD/OSV, and produces signed OpenVEX attestations.",
+    "repository_url": "https://github.com/theperipetycompany/cra-switch-action",
+    "website_url": "https://craswitch.dev",
+    "capabilities": [
+      "CBOM",
+      "SBOM",
+      "VDR/VEX"
+    ],
+    "availability": [
+      "FREEMIUM",
+      "SUBSCRIPTION"
+    ],
+    "functions": [
+      "ANALYSIS",
+      "DISTRIBUTE",
+      "PACKAGE_MANAGER_INTEGRATION",
+      "SIGNING/NOTARY"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION",
+      "SECURITY_VULNERABILITIES"
+    ],
+    "packaging": [
+      "APPLICATION",
+      "COMMAND_LINE_UTILITY",
+      "GITHUB_ACTION",
+      "GITHUB_APP"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "PRE-BUILD",
+      "BUILD",
+      "POST-BUILD",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "PACKAGE_URL",
+      "SPDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "GO",
+      "JAVA",
+      "JAVASCRIPT/TYPESCRIPT",
+      "NODE.JS",
+      "PYTHON",
+      "RUST"
+    ]
+  }
+}
