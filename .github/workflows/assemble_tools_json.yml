@@ -103,7 +103,9 @@ jobs:
         run: git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
 
   publish:
-    needs: [push-back]
+    name: deploy
+    needs:
+      - push-back
     uses: $/.github/workflows/publish_toolcenter.yml
     secrets:
       CLOUDFLARE_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
