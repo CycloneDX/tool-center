@@ -100,12 +100,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
 
-  publish:
-    name: deploy
-    needs:
-      - push-back
-    runs-on: ubuntu-latest
-    steps:
-      - name: Trigger Cloudflare Deploy Hook
-        run: curl -X POST '${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}'
-
+  # publish:
+  #  job not done here
+  #  but triggered per `workflow_run` in `publish_toolcenter.yml`

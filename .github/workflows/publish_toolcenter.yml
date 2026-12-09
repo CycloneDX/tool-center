@@ -6,6 +6,11 @@ on:
     paths:
       - "tools.json"
       - ".github/workflows/publish_toolcenter.yml"
+  workflow_run:
+    branches: [ 'master', 'main' ]
+    workflows: # workflow names, not the filenames!
+      - "Assemble tools.json"
+    types: [ "completed" ]
   workflow_dispatch:
 
 # https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/controlling-permissions-for-github_token
@@ -17,6 +22,11 @@ concurrency:
 
 jobs:
   trigger_deploy:
+    if: >-
+      ${{
+           github.event_name != 'workflow_run'
+        || github.event.workflow_run.conclusion == 'success' 
+      }}
     name: deploy
     runs-on: ubuntu-latest
     steps:
