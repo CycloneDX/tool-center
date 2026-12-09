@@ -12,7 +12,9 @@ on:
 permissions: { }
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  # Reusable workflows inherit github.workflow from the caller.
+  # Prefix the group to avoid cancelling the caller.
+  group: assemble-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
