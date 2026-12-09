@@ -14,16 +14,10 @@
       "HBOM"
     ],
     "functions": [
-      "ANALYSIS",
-      "AUTHOR",
-      "TRANSFORM"
+      "ANALYSIS"
     ],
     "analysis": [
-      "POLICY_EVALUATION",
-      "SECURITY_VULNERABILITIES"
-    ],
-    "transform": [
-      "BOM_STANDARD"
+      "POLICY_EVALUATION"
     ],
     "packaging": [
       "APPLICATION",
@@ -54,6 +48,7 @@
       ".NET",
       "ERLANG_ELIXIR",
       "GO",
+      "GROOVY",
       "JAVA",
       "JAVASCRIPT/TYPESCRIPT",
       "KOTLIN",
