@@ -1,0 +1,35 @@
+{
+    "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+    "specVersion": "2.0",
+    "tool": {
+        "name": "DEEPBOM",
+        "publisher": "Jun-Hwan Kwon",
+        "description": "Inspects AI model artifacts locally and exports CycloneDX 1.7 AI/ML BOMs with file hashes, serialized model evidence and source-attributed publisher declarations. Provides a browser workspace, CLI and MCP integrations.",
+        "repository_url": "https://github.com/JunHwan-Kwon/deepbom",
+        "website_url": "https://deepbom.org/",
+        "capabilities": [
+            "AI/ML-BOM"
+        ],
+        "packaging": [
+            "APPLICATION",
+            "COMMAND_LINE_UTILITY"
+        ],
+        "lifecycle": [
+            "POST-BUILD"
+        ],
+        "supportedStandards": [
+            "CYCLONEDX",
+            "SPDX"
+        ],
+        "cycloneDxVersion": [
+            "CYCLONEDX_V1.7"
+        ],
+        "availability": [
+            "OPEN_SOURCE",
+            "OSI_APPROVED"
+        ],
+        "functions": [
+            "ANALYSIS"
+        ]
+    }
+}
