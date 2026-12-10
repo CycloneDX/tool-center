@@ -23,6 +23,13 @@
         ],
         "cycloneDxVersion": [
             "CYCLONEDX_V1.7"
+        ],
+        "availability": [
+            "OPEN_SOURCE",
+            "OSI_APPROVED"
+        ],
+        "functions": [
+            "ANALYSIS"
         ]
     }
 }
