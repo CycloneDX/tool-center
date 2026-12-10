@@ -19,7 +19,7 @@
     ],
     "functions": [
       "ANALYSIS",
-      "AUTHOR",
+      "TRANSFORM",
       "SIGNING/NOTARY"
     ],
     "analysis": [
