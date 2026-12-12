@@ -6,7 +6,7 @@
     "publisher": "AnnexSeal",
     "description": "Zero-egress EU CRA, BSI TR-03183-2 v2.1.0 & US FDA 510(k) SBOM validator, auto-healer (CDX JSON/XML & SPDX TV to 1.6/3.0.1), release diff, merger, offline 1,808-CVE CISA KEV VEX triage & Ed25519 10-year Annex VII bundler.",
     "repository_url": "https://github.com/AnnexSeal/annexseal",
-    "website_url": "https://annexseal.pages.dev/",
+    "website_url": "https://annexseal.dev/",
     "capabilities": [
       "SBOM",
       "VDR/VEX"
