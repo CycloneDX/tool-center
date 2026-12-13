@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "ConformAI",
+    "publisher": "ConformAI",
+    "description": "European Compliance, RegTech, and Certification-Readiness platform with a Rust CLI and GitHub Action that analyzes CycloneDX 1.5 SBOMs for EU AI Act, CRA, ISO 42001, ISO 27001, NIS2, and DORA audit readiness.",
+    "repository_url": "https://github.com/ConformAITech/conformai-action",
+    "website_url": "https://conformai.tech",
+    "capabilities": ["SBOM", "AI/ML-BOM"],
+    "availability": ["COMMERCIAL_LICENSE", "SUBSCRIPTION"],
+    "functions": ["ANALYSIS", "AUTHOR"],
+    "analysis": ["LICENSE_REPORTING", "POLICY_EVALUATION", "SECURITY_VULNERABILITIES"],
+    "packaging": ["APPLICATION", "COMMAND_LINE_UTILITY", "GITHUB_ACTION"],
+    "platform": ["LINUX", "MAC", "WINDOWS"],
+    "lifecycle": ["BUILD", "POST-BUILD", "OPERATIONS"],
+    "supportedStandards": ["CYCLONEDX", "SLSA", "SPDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.5"],
+    "supportedLanguages": ["PYTHON", "RUBY", "JAVASCRIPT/TYPESCRIPT", "NODE.JS", "RUST", "GO", "JAVA"]
+  }
+}
