@@ -1,0 +1,16 @@
+{
+  "$schema": "../schemas/tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "VamiAppSec",
+    "publisher": "VamiSec GmbH",
+    "description": "VamiAppSec uses Syft to generate a CycloneDX SBOM for each software release. It tracks released components against new vulnerability advisories and makes versioned SBOMs available through its REST API.",
+    "website_url": "https://vamiappsec.com/",
+    "capabilities": ["SBOM"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["SECURITY_VULNERABILITIES"],
+    "packaging": ["APPLICATION"],
+    "supportedStandards": ["CYCLONEDX", "SPDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.6"]
+  }
+}
