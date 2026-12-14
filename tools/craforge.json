@@ -4,7 +4,7 @@
   "tool": {
     "name": "CRAForge",
     "publisher": "Auton",
-    "description": "EU-hosted Cyber Resilience Act (CRA) SBOM & VEX workbench: validates CycloneDX 1.5/1.6 and SPDX 2.3/3.0.1 against BSI TR-03183-2 v2.1.0, correlates OSV/CISA KEV/ENISA EUVD, tracks Art. 14 SLAs, and converts SBOM formats.",
+    "description": "EU-hosted CRA SBOM & VEX workbench with MIT CLI (@craforge/cli) & GitHub Action: validates CycloneDX 1.5/1.6 & SPDX 2.3/3.0.1 against BSI TR-03183-2 v2.1.0, correlates OSV/KEV/ENISA EUVD, and converts SBOMs.",
     "website_url": "https://craforge.eu",
     "capabilities": [
       "SBOM",
@@ -28,7 +28,9 @@
       "BOM_STANDARD"
     ],
     "packaging": [
-      "APPLICATION"
+      "APPLICATION",
+      "COMMAND_LINE_UTILITY",
+      "GITHUB_ACTION"
     ],
     "library": [],
     "platform": [
@@ -59,6 +61,7 @@
       "PHP",
       "PYTHON",
       "RUST"
-    ]
+    ],
+    "repository_url": "https://github.com/Auton-at/craforge-gate"
   }
 }
