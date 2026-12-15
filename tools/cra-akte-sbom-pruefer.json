@@ -1,0 +1,38 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "CRA-Akte SBOM-Prüfer",
+    "publisher": "CRA-Akte",
+    "description": "Free web app that checks CycloneDX 1.4-1.6 and SPDX 2.2/2.3 JSON SBOMs locally in the browser, without upload: required fields, data types, references, purl syntax and data quality for EU CRA SBOM duties. German UI.",
+    "website_url": "https://cra-akte.de/sbom-pruefer.html",
+    "capabilities": [
+      "SBOM"
+    ],
+    "availability": [],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "transform": [],
+    "packaging": [
+      "APPLICATION"
+    ],
+    "library": [],
+    "platform": [],
+    "lifecycle": [],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "SPDX",
+      "PACKAGE_URL"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6",
+      "CYCLONEDX_V1.5",
+      "CYCLONEDX_V1.4"
+    ],
+    "supportedLanguages": []
+  }
+}
