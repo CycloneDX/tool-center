@@ -1,0 +1,36 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "CipherVey",
+    "publisher": "İsmail Mert Yördem",
+    "description": "Browser-based cryptographic inventory and post-quantum migration planning for Java and Python source code. Imports CycloneDX 1.6 and 1.7 CBOM JSON and builds an evidence-linked migration roadmap with owners and due dates and brandable client reports.",
+    "website_url": "https://ciphervey.pages.dev/",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "COMMERCIAL_LICENSE"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "packaging": [
+      "APPLICATION"
+    ],
+    "lifecycle": [
+      "PRE-BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.7",
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "JAVA",
+      "PYTHON"
+    ]
+  }
+}
