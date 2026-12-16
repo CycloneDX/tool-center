@@ -4,7 +4,7 @@
   "tool": {
     "name": "cbom-tools",
     "publisher": "FIBEMATE",
-    "description": "A CLI for generating Cryptographic Bill of Materials (CBOM) by scanning source repositories for cryptographic algorithm usage, producing CycloneDX 1.6 CBOM output with schema validation.",
+    "description": "generates CycloneDX 1.7 CBOMs by default (`--spec 1.6` also supported), with output schema-validated against the version it declares; round-trips and schema-validates 1.6.2 / 1.7.2 CBOMs in JSON and XML",
     "repository_url": "https://github.com/Lennonhaha/fibemate-tools",
     "website_url": "https://github.com/Lennonhaha/fibemate-tools/tree/main/cbom-tools#readme",
     "capabilities": ["CBOM"],
