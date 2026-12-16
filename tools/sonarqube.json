@@ -3,8 +3,8 @@
   "specVersion": "2.0",
   "tool": {
     "name": "SonarQube",
-    "publisher": "SonarSource",
-    "description": "SonarQube allows developers and development teams to write clean code and remediate existing code organically, so they can focus on the work they love and maximize the value they generate for businesses.",
+    "publisher": "SonarSource Sàrl",
+    "description": "Verification and governance for human- and agent-written code. Analyze every code change for bugs, vulnerabilities, secrets, and maintainability across 40+ languages, enforce merge decisions through quality gates, and record every check as evidence.",
     "repository_url": "https://github.com/SonarSource/sonarqube",
     "website_url": "https://www.sonarsource.com/products/sonarqube/",
     "availability": [
@@ -25,7 +25,8 @@
       "CONTAINER_IMAGE"
     ],
     "library": [
-      "JAVA"
+      "JAVA",
+      "JAVASCRIPT_TYPESCRIPT"
     ],
     "platform": [
       "LINUX",
@@ -40,6 +41,7 @@
     "supportedLanguages": [
       "C/C++",
       "GO",
+      "GROOVY",
       "JAVA",
       "JAVASCRIPT/TYPESCRIPT",
       ".NET",
@@ -47,6 +49,7 @@
       "PHP",
       "PYTHON",
       "RUBY",
+      "RUST",
       "SWIFT",
       "SCALA",
       "KOTLIN"
