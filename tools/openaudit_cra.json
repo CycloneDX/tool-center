@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "OpenAudit CRA Free",
+    "publisher": "jmbailey-bio",
+    "description": "OpenAudit CRA 1.1.0 checks CycloneDX 1.6 and 1.7 JSON and XML against selected BSI TR-03183-2 v2.1.0 rules. It flags embedded vulnerability data for separate VEX records and reviews a compact SPDX 3.0.1 JSON-LD profile offline.",
+    "repository_url": "https://github.com/jmbailey-bio/openaudit-cra",
+    "website_url": "https://github.com/jmbailey-bio/openaudit-cra/blob/v1.1.0/README.md",
+    "capabilities": [
+      "SBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC"
+    ],
+    "lifecycle": [
+      "POST-BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "SPDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6",
+      "CYCLONEDX_V1.7"
+    ]
+  }
+}
