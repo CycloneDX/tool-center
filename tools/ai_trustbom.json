@@ -1,0 +1,17 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "AI TrustBOM",
+    "publisher": "Resolve Interim Ltd",
+    "description": "Records the AI providers, models and tools found in a Git repository, with file and line evidence, and exports them as a CycloneDX 1.6 BOM.",
+    "website_url": "https://aitrustbom.com",
+    "repository_url": "https://github.com/resolveinterim/aitrustbom-releases",
+    "capabilities": ["AI/ML-BOM"],
+    "availability": ["FREEMIUM", "COMMERCIAL_LICENSE"],
+    "packaging": ["COMMAND_LINE_UTILITY"],
+    "platform": ["WINDOWS", "MAC", "LINUX"],
+    "supportedStandards": ["CYCLONEDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.6"]
+  }
+}
