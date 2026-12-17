@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "KavachQ",
+    "publisher": "V Innovation Labs",
+    "description": "Post-quantum readiness platform. Discovers cryptography across an estate, scores quantum risk, plans migration to ML-KEM/ML-DSA, and emits CycloneDX 1.7 CBOMs signed with ML-DSA-65 that verify offline.",
+    "website_url": "https://kavachq.in/platform",
+    "capabilities": [
+      "CBOM",
+      "SBOM",
+      "AI/ML-BOM",
+      "HBOM",
+      "VDR/VEX"
+    ],
+    "availability": [
+      "COMMERCIAL_LICENSE",
+      "FREEMIUM"
+    ],
+    "functions": [
+      "ANALYSIS",
+      "TRANSFORM",
+      "SIGNING/NOTARY"
+    ],
+    "analysis": [
+      "SECURITY_VULNERABILITIES",
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "APPLICATION",
+      "CONTAINER_IMAGE"
+    ],
+    "lifecycle": [
+      "OPERATIONS",
+      "DISCOVERY"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "SPDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.7",
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
