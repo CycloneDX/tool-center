@@ -4,7 +4,7 @@
   "tool": {
     "name": "Agnes",
     "publisher": "Agnes",
-    "description": "Web app that analyses the frontend code of GitHub and Bitbucket repositories every day. Each analysis generates a CycloneDX SBOM of the installed npm and Composer packages, with licences, the dependency graph and known vulnerabilities from OSV.",
+    "description": "Web app that analyses the frontend code of GitHub, GitLab, Bitbucket and Azure DevOps repositories every day. Each analysis generates a CycloneDX SBOM of the installed npm and Composer packages, with licences, the dependency graph and known vulnerabilities from OSV.",
     "website_url": "https://agnes.dev/sbom",
     "capabilities": [
       "SBOM",
