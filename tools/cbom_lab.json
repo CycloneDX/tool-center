@@ -1,0 +1,17 @@
+{
+  "specVersion": "2.0",
+  "tool": {
+    "name": "CBOM Lab",
+    "publisher": "CBOM Lab",
+    "description": "Free web tool that scans one domain's public surface (TLS, certificates, DNSSEC, mail transport, SSH host keys, JWKS) and exports a CycloneDX 1.6 CBOM with a quantum-readiness grade. No sign-up; the CBOM is marked incomplete.",
+    "website_url": "https://www.cbomlab.com/",
+    "capabilities": ["CBOM"],
+    "availability": ["FREEMIUM"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["POLICY_EVALUATION"],
+    "packaging": ["APPLICATION"],
+    "lifecycle": ["DISCOVERY", "OPERATIONS"],
+    "supportedStandards": ["CYCLONEDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.6"]
+  }
+}
