@@ -1,0 +1,17 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Tahsin",
+    "publisher": "Osama Mohamed",
+    "description": "Free, browser-only post-quantum cryptography readiness planner: reads CycloneDX CBOM and other crypto inventories, scores quantum risk per asset and builds an Arabic/English P0-P3 migration plan.",
+    "repository_url": "https://github.com/tahsin-pqc/tahsin",
+    "website_url": "https://tahsin-pqc.github.io/tahsin/",
+    "capabilities": ["CBOM"],
+    "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["ANALYSIS"],
+    "packaging": ["APPLICATION"],
+    "lifecycle": ["OPERATIONS", "DISCOVERY"],
+    "supportedStandards": ["CYCLONEDX"]
+  }
+}
