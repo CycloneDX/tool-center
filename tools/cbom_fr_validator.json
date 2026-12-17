@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "cbom.fr CBOM Validator",
+    "publisher": "post-quantique.fr",
+    "description": "Browser-based CBOM validator: checks CycloneDX 1.6 and 1.7 JSON against the official schemas, scores completeness, summarizes quantum risk with ANSSI, NSA and CNSA 2.0 rule profiles, and compares two CBOMs. Files are processed locally. No signup.",
+    "website_url": "https://cbom.fr/validateur",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "FREEMIUM"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "transform": [],
+    "packaging": [],
+    "library": [],
+    "platform": [],
+    "lifecycle": [
+      "POST-BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6",
+      "CYCLONEDX_V1.7"
+    ],
+    "supportedLanguages": []
+  }
+}
