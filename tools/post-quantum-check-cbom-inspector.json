@@ -1,0 +1,35 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Post-Quantum Check — CycloneDX 1.6 CBOM Inspector & Validator",
+    "publisher": "Sam's Web Consultation",
+    "description": "Free browser-based CycloneDX 1.6 CBOM inspector and validator. Parses cbom.json locally (no uploads) to validate structure, classify assets as Post-Quantum/Hybrid vs Classical-Only, and check ASD Control ISM-1917 / 2030 readiness.",
+    "website_url": "https://postquantum.au/tools/cbom-inspector",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "FREEMIUM"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "APPLICATION"
+    ],
+    "lifecycle": [
+      "POST-BUILD",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
