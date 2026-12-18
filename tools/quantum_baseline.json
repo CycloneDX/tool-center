@@ -1,0 +1,30 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Quantum Baseline",
+    "publisher": "Quantum Baseline",
+    "description": "Checks which public servers of a domain (websites, mail, SSH, VPN portals) offer post-quantum ML-KEM key exchange, using passive handshakes, and writes a dated CycloneDX 1.6 CBOM, a PDF report and a fix list ordered by risk. Free check of one server.",
+    "website_url": "https://quantumbaseline.com",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "FREEMIUM",
+      "SUBSCRIPTION"
+    ],
+    "packaging": [
+      "APPLICATION"
+    ],
+    "lifecycle": [
+      "OPERATIONS",
+      "DISCOVERY"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
