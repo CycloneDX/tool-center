@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "gerion-cbom",
+    "publisher": "Gerion AppSec",
+    "description": "Static scanner that inventories algorithms, keys, certificates, TLS settings and crypto libraries in Java, Kotlin and Python source as a CycloneDX 1.6 or 1.7 CBOM, with a post-quantum policy check and an offline viewer.",
+    "repository_url": "https://github.com/gerion-appsec/gerion-cbom",
+    "website_url": "https://github.com/gerion-appsec/gerion-cbom",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "LIBRARY",
+      "GITHUB_ACTION"
+    ],
+    "library": [
+      "PYTHON"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "PRE-BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "PACKAGE_URL"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.7",
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "JAVA",
+      "KOTLIN",
+      "PYTHON"
+    ]
+  }
+}
