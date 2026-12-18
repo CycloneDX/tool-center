@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "pq-doctor",
+    "publisher": "Marios Fakiolas",
+    "description": "Post-quantum readiness scanner that probes negotiated TLS/SSH key exchange, signature algorithms and certificate keys on hosts, endpoints, containers, Kubernetes and clouds, and emits a CycloneDX 1.6 CBOM with NIST quantum security levels.",
+    "repository_url": "https://github.com/fakiolinho/pq-doctor",
+    "website_url": "https://fakiolinho.github.io/pq-doctor/",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "CONTAINER_IMAGE",
+      "GITHUB_ACTION"
+    ],
+    "library": [
+      "RUST"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "POST-BUILD",
+      "DISCOVERY",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
