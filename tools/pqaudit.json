@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "pqaudit",
+    "publisher": "Shadab Hussain",
+    "description": "Post-quantum readiness auditor. Scans source, dependencies, certificates, IaC and live TLS 1.3 and SSHv2 endpoints, classifies against NIST FIPS 203/204/205 and CNSA 2.0, and emits CycloneDX 1.6 CBOM and SARIF. Standard library only.",
+    "repository_url": "https://github.com/techwithshadab/pqaudit",
+    "website_url": "https://techwithshadab.github.io/pqaudit/",
+    "capabilities": ["CBOM"],
+    "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["POLICY_EVALUATION"],
+    "packaging": ["COMMAND_LINE_UTILITY", "GITHUB_ACTION", "CONTAINER_IMAGE"],
+    "platform": ["LINUX", "MAC", "WINDOWS"],
+    "lifecycle": ["DISCOVERY", "POST-BUILD", "OPERATIONS"],
+    "supportedStandards": ["CYCLONEDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.6"],
+    "supportedLanguages": ["C/C++", ".NET", "GO", "JAVA", "JAVASCRIPT/TYPESCRIPT", "KOTLIN", "PHP", "PYTHON", "RUBY", "RUST", "SCALA", "SWIFT"]
+  }
+}
