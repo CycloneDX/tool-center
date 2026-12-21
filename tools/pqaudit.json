@@ -9,7 +9,7 @@
     "website_url": "https://techwithshadab.github.io/pqaudit/",
     "capabilities": ["CBOM"],
     "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
-    "functions": ["ANALYSIS"],
+    "functions": ["ANALYSIS", "TRANSFORM"],
     "analysis": ["POLICY_EVALUATION"],
     "packaging": ["COMMAND_LINE_UTILITY", "GITHUB_ACTION", "CONTAINER_IMAGE"],
     "platform": ["LINUX", "MAC", "WINDOWS"],
