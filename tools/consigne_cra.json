@@ -3,7 +3,7 @@
   "tool": {
     "name": "consigne-cra (free edition)",
     "publisher": "Consigne",
-    "description": "Command-line tool that builds CycloneDX 1.6 SBOMs from lockfiles, checks OSV and CISA KEV, and records VEX triage. Can run fully offline with local OSV and KEV files.",
+    "description": "Command-line tool that builds CycloneDX 1.6 SBOMs from lockfiles, checks OSV and CISA KEV, and records VEX triage. Can run fully offline with local OSV and KEV files. Interface and documentation are in French.",
     "repository_url": "https://github.com/Consigne-Studio/consigne-cra",
     "website_url": "https://consignestudio.fr/produits/suivi-cra/",
     "capabilities": [
