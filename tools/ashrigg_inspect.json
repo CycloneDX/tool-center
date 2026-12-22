@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Ashrigg Inspect",
+    "publisher": "Ashrigg Software",
+    "description": "CLI, GitHub Action, and MCP server that writes CycloneDX and SPDX SBOMs for container images and projects, and audits images, projects, and SBOM files for known vulnerabilities, offline if needed. Free tier; policy, notices, and signing are paid.",
+    "website_url": "https://ashrigg.com/inspect",
+    "capabilities": ["SBOM", "VDR/VEX"],
+    "availability": ["FREEMIUM", "SUBSCRIPTION"],
+    "functions": ["ANALYSIS", "TRANSFORM", "SIGNING/NOTARY", "DISTRIBUTE"],
+    "analysis": ["SECURITY_VULNERABILITIES", "POLICY_EVALUATION", "LICENSE_REPORTING", "OUTDATED_COMPONENTS"],
+    "transform": ["BOM_STANDARD", "BOM_VERSION"],
+    "packaging": ["COMMAND_LINE_UTILITY", "GITHUB_ACTION"],
+    "platform": ["LINUX", "MAC"],
+    "lifecycle": ["PRE-BUILD", "POST-BUILD"],
+    "supportedStandards": ["CYCLONEDX", "SPDX", "PACKAGE_URL"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.7", "CYCLONEDX_V1.6", "CYCLONEDX_V1.5", "CYCLONEDX_V1.4", "CYCLONEDX_V1.3", "CYCLONEDX_V1.2"],
+    "supportedLanguages": ["C/C++", ".NET", "ERLANG_ELIXIR", "GO", "JAVA", "JAVASCRIPT/TYPESCRIPT", "NODE.JS", "PHP", "PYTHON", "RUBY", "RUST", "SCALA", "SWIFT"]
+  }
+}
