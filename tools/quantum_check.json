@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Quantum Check",
+    "publisher": "Cyber Soldier",
+    "description": "Finds cryptography in source code, compiled programs, container images and live servers, and shows what a quantum computer could break. Writes a CycloneDX CBOM, compares two, and joins CycloneDX and SPDX lists of suppliers. Runs on your computer.",
+    "repository_url": "https://github.com/cybrsoldier/quantum-check",
+    "website_url": "https://cybrsoldier.com/quantum/",
+    "capabilities": ["CBOM"],
+    "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["ANALYSIS", "TRANSFORM"],
+    "transform": ["BOM_STANDARD"],
+    "packaging": ["COMMAND_LINE_UTILITY", "CONTAINER_IMAGE", "GITHUB_ACTION"],
+    "platform": ["LINUX", "MAC", "WINDOWS"],
+    "lifecycle": ["PRE-BUILD", "POST-BUILD", "DISCOVERY"],
+    "supportedStandards": ["CYCLONEDX", "SPDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.7", "CYCLONEDX_V1.6"],
+    "supportedLanguages": ["C/C++", ".NET", "GO", "JAVA", "JAVASCRIPT/TYPESCRIPT", "PHP", "PYTHON", "RUST"]
+  }
+}
