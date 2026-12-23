@@ -4,7 +4,7 @@
   "tool": {
     "name": "trstctl",
     "publisher": "ctlplne studio",
-    "description": "Self-hosted tool that inventories cryptographic assets from TLS endpoints and host configuration files and exports a CycloneDX Cryptography Bill of Materials (CBOM).",
+    "description": "Self-hosted tool that checks imported CycloneDX CBOMs against cryptographic policy, links findings to libraries when the BOM identifies a provider, and exports a CBOM from TLS endpoints and host configurations.",
     "repository_url": "https://github.com/ctlplne/trstctl",
     "capabilities": [
       "CBOM"
@@ -12,7 +12,12 @@
     "availability": [
       "FREEMIUM"
     ],
-    "functions": [],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
     "packaging": [
       "APPLICATION",
       "COMMAND_LINE_UTILITY"
