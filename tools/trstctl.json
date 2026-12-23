@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "trstctl",
+    "publisher": "ctlplne studio",
+    "description": "Self-hosted tool that checks imported CycloneDX CBOMs against cryptographic policy, links findings to libraries when the BOM identifies a provider, and exports a CBOM from TLS endpoints and host configurations.",
+    "repository_url": "https://github.com/ctlplne/trstctl",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "FREEMIUM"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "APPLICATION",
+      "COMMAND_LINE_UTILITY"
+    ],
+    "lifecycle": [
+      "DISCOVERY",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6",
+      "CYCLONEDX_V1.7"
+    ]
+  }
+}
