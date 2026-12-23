@@ -1,0 +1,32 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "trstctl",
+    "publisher": "ctlplne studio",
+    "description": "Self-hosted tool that inventories cryptographic assets from TLS endpoints and host configuration files and exports a CycloneDX Cryptography Bill of Materials (CBOM).",
+    "repository_url": "https://github.com/ctlplne/trstctl",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "FREEMIUM"
+    ],
+    "functions": [],
+    "packaging": [
+      "APPLICATION",
+      "COMMAND_LINE_UTILITY"
+    ],
+    "lifecycle": [
+      "DISCOVERY",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6",
+      "CYCLONEDX_V1.7"
+    ]
+  }
+}
