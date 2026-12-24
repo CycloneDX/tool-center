@@ -1,0 +1,20 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Ebb",
+    "publisher": "Velella",
+    "description": "Checks CycloneDX and SPDX SBOMs for end-of-life and deprecated components and enriches them with sourced lifecycle data.",
+    "repository_url": "https://github.com/velella-sh/ebb",
+    "website_url": "https://velella.sh/ebb/",
+    "capabilities": ["SBOM"],
+    "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["OUTDATED_COMPONENTS"],
+    "packaging": ["COMMAND_LINE_UTILITY", "LIBRARY", "GITHUB_ACTION"],
+    "library": ["JAVASCRIPT_TYPESCRIPT"],
+    "platform": ["LINUX", "MAC", "WINDOWS"],
+    "supportedStandards": ["CYCLONEDX", "SPDX", "PACKAGE_URL"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.7", "CYCLONEDX_V1.6", "CYCLONEDX_V1.5", "CYCLONEDX_V1.4", "CYCLONEDX_V1.3"]
+  }
+}
