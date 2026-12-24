@@ -1,0 +1,19 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "VeriSBOM",
+    "publisher": "SlateRule",
+    "description": "Hosted checker and MIT CLI/GitHub Action that analyze CycloneDX and SPDX SBOMs, lockfiles, or public GitHub repos for OSV vulnerabilities, CISA KEV hits, license risk, and EU CRA readiness.",
+    "repository_url": "https://github.com/karimdjermoun-svg/verisbom-cli",
+    "website_url": "https://verisbom.com/tools/cra-sbom-checker",
+    "capabilities": ["SBOM"],
+    "availability": ["FREEMIUM", "OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["SECURITY_VULNERABILITIES", "LICENSE_REPORTING", "POLICY_EVALUATION"],
+    "packaging": ["APPLICATION", "COMMAND_LINE_UTILITY", "GITHUB_ACTION"],
+    "platform": ["LINUX", "MAC", "WINDOWS"],
+    "lifecycle": ["POST-BUILD", "OPERATIONS"],
+    "supportedStandards": ["CYCLONEDX", "SPDX", "PACKAGE_URL"]
+  }
+}
