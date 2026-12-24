@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "pqscan",
+    "publisher": "Lucas Vicentini",
+    "description": "Open-source CLI for cryptographic discovery and post-quantum migration planning. Scans source code, dependencies, certificates, configuration files and TLS endpoints; generates CycloneDX 1.6 CBOMs and prioritized risk reports (in Portuguese).",
+    "repository_url": "https://github.com/lucv555/pqscan",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "GITHUB_ACTION"
+    ],
+    "platform": [
+      "LINUX",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "PRE-BUILD",
+      "DISCOVERY"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "PACKAGE_URL"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "PYTHON",
+      "JAVA",
+      "KOTLIN",
+      "JAVASCRIPT/TYPESCRIPT",
+      "GO",
+      ".NET"
+    ]
+  }
+}
