@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "QuantumGuard",
+    "publisher": "Runtime Slayers",
+    "description": "AST and multi-language CycloneDX v1.6 CBOM scanner and CI policy gate (NSA CNSA 2.0, US EO 14412, India CERT-In) bundled with hybrid PQC (SecP384r1MLKEM1024 + ML-DSA-87) and ETSI GS QKD 014 transport.",
+    "repository_url": "https://github.com/Runtime-Slayers/QuantumGuard",
+    "website_url": "https://pypi.org/project/quantumguard-cnsa2/",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "functions": [
+      "AUTHOR",
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION",
+      "SECURITY_VULNERABILITIES"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "LIBRARY",
+      "GITHUB_ACTION",
+      "CONTAINER_IMAGE"
+    ],
+    "library": [
+      "PYTHON"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "PRE-BUILD",
+      "BUILD",
+      "POST-BUILD",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "PYTHON",
+      "C/C++",
+      "JAVASCRIPT/TYPESCRIPT"
+    ]
+  }
+}
