@@ -4,33 +4,41 @@
   "tool": {
     "name": "opencbom",
     "publisher": "opencbom",
-    "description": "Open registry of CycloneDX CBOMs for npm, PyPI, Maven, Go, crates.io and NuGet packages (data CC BY 4.0), with a JSON API and MCP server to check dependencies for quantum-vulnerable cryptography and post-quantum support.",
+    "description": "Open registry of cryptographic evidence for open-source packages: exact-version CycloneDX CBOMs for 100,000+ packages in six ecosystems, with a free API, bulk data and a CLI that checks lock files, scans code and enriches SBOMs.",
+    "repository_url": "https://git.opencbom.com/opencbom/opencbom",
     "website_url": "https://opencbom.com",
     "capabilities": [
       "CBOM"
     ],
-    "functions": [
-      "ANALYSIS",
-      "DISTRIBUTE"
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
     ],
-    "analysis": [
-      "SECURITY_VULNERABILITIES",
-      "POLICY_EVALUATION"
+    "functions": [
+      "ANALYSIS"
     ],
     "packaging": [
-      "APPLICATION"
+      "COMMAND_LINE_UTILITY"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC"
     ],
     "lifecycle": [
-      "POST-BUILD",
-      "DISCOVERY"
+      "PRE-BUILD",
+      "BUILD",
+      "POST-BUILD"
     ],
     "supportedStandards": [
       "CYCLONEDX",
-      "SPDX",
-      "PACKAGE_URL"
+      "PACKAGE_URL",
+      "SPDX"
     ],
     "cycloneDxVersion": [
-      "CYCLONEDX_V1.6"
+      "CYCLONEDX_V1.6",
+      "CYCLONEDX_V1.5",
+      "CYCLONEDX_V1.4",
+      "CYCLONEDX_V1.3"
     ],
     "supportedLanguages": [
       ".NET",
