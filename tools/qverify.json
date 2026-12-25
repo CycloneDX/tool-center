@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "qverify",
+    "publisher": "Quantatest Global",
+    "description": "Offline pure-Go CLI and library that verifies NIST FIPS 204 ML-DSA-87 signatures on CycloneDX 1.6 CBOM JSON and cryptographic cutover receipts, with explain and diff commands. Uses Go crypto/mldsa, no third-party modules, no network calls.",
+    "repository_url": "https://github.com/QuantatestGlobal/qverify",
+    "website_url": "https://quantatest.ai/open-source",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "functions": [
+      "ANALYSIS",
+      "SIGNING/NOTARY"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "LIBRARY"
+    ],
+    "library": [
+      "GO"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "POST-BUILD",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
