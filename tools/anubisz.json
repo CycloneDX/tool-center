@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "AnubisZ",
+    "publisher": "AnubisZ Security LLC",
+    "description": "Sovereign post-quantum security suite generating and verifying offline ML-DSA-87-signed CycloneDX 1.6 Cryptography Bills of Materials (CBOM) and SBOMs bound to cross-OS binary provenance.",
+    "website_url": "https://anubisz.com/architecture/",
+    "capabilities": [
+      "CBOM",
+      "SBOM"
+    ],
+    "availability": [
+      "COMMERCIAL_LICENSE",
+      "SUBSCRIPTION"
+    ],
+    "functions": [
+      "ANALYSIS",
+      "DISTRIBUTE",
+      "SIGNING/NOTARY"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "APPLICATION",
+      "COMMAND_LINE_UTILITY"
+    ],
+    "library": [
+      "RUST"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "BUILD",
+      "POST-BUILD",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "PACKAGE_URL"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "RUST"
+    ]
+  }
+}
