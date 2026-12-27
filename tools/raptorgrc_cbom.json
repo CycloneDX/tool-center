@@ -4,14 +4,17 @@
   "tool": {
     "name": "RaptorGRC CBOM",
     "publisher": "Biff Labs Ltd",
-    "description": "Self-hosted, agentless scanner that inventories the certificates, keys, protocols and algorithms in use across an estate, rates quantum vulnerability, plans post-quantum migration and exports a signed CycloneDX 1.7 CBOM.",
+    "description": "Self-hosted, agentless scanner that inventories the certificates, keys, protocols and algorithms in use across networks, cloud and source code, rates quantum vulnerability, imports CycloneDX CBOMs and exports a signed CycloneDX 1.7 CBOM.",
     "website_url": "https://raptorgrc.com/products/cbom",
     "capabilities": ["CBOM"],
+    "availability": ["COMMERCIAL_LICENSE", "FREEMIUM"],
     "functions": ["ANALYSIS", "SIGNING/NOTARY"],
+    "analysis": ["POLICY_EVALUATION"],
     "packaging": ["CONTAINER_IMAGE"],
     "platform": ["LINUX"],
-    "lifecycle": ["OPERATIONS", "DISCOVERY"],
+    "lifecycle": ["PRE-BUILD", "POST-BUILD", "OPERATIONS", "DISCOVERY"],
     "supportedStandards": ["CYCLONEDX"],
-    "cycloneDxVersion": ["CYCLONEDX_V1.7"]
+    "cycloneDxVersion": ["CYCLONEDX_V1.7", "CYCLONEDX_V1.6"],
+    "supportedLanguages": [".NET", "GO", "JAVA", "PHP", "PYTHON"]
   }
 }
