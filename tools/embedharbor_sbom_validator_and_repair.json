@@ -1,0 +1,14 @@
+{
+  "specVersion": "2.0",
+  "tool": {
+    "name": "EmbedHarbor SBOM Validator & Repair",
+    "publisher": "EmbedHarbor",
+    "description": "Free, proprietary web tool for checking CycloneDX and SPDX SBOMs. Review findings, confirm supported repairs, revalidate the working copy and download the revised SBOM. Uploaded files are processed on EmbedHarbor servers.",
+    "website_url": "https://embedharbor.com/tools/sbom-validator-and-repair/",
+    "capabilities": ["SBOM"],
+    "functions": ["ANALYSIS"],
+    "packaging": ["APPLICATION"],
+    "supportedStandards": ["CYCLONEDX", "SPDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.4", "CYCLONEDX_V1.5", "CYCLONEDX_V1.6", "CYCLONEDX_V1.7"]
+  }
+}
