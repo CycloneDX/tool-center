@@ -1,0 +1,17 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Patch Horizon SBOM Viewer",
+    "publisher": "Patch Horizon",
+    "description": "Browser tool for CycloneDX and SPDX files. Lists components and licences, adds published end-of-support dates, compares two SBOMs and exports to Excel. Files are not uploaded. Viewing is free; full reports are paid.",
+    "website_url": "https://patchhorizon.com/sbom",
+    "capabilities": ["SBOM"],
+    "availability": ["FREEMIUM"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["LICENSE_REPORTING", "OUTDATED_COMPONENTS"],
+    "lifecycle": ["POST-BUILD", "OPERATIONS"],
+    "supportedStandards": ["CYCLONEDX", "PACKAGE_URL", "SPDX"],
+    "cycloneDxVersion": ["CYCLONEDX_V1.2", "CYCLONEDX_V1.3", "CYCLONEDX_V1.4", "CYCLONEDX_V1.5", "CYCLONEDX_V1.6", "CYCLONEDX_V1.7"]
+  }
+}
