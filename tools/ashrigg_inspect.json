@@ -12,7 +12,7 @@
     "analysis": ["SECURITY_VULNERABILITIES", "POLICY_EVALUATION", "LICENSE_REPORTING", "OUTDATED_COMPONENTS"],
     "transform": ["BOM_STANDARD", "BOM_VERSION"],
     "packaging": ["COMMAND_LINE_UTILITY", "GITHUB_ACTION"],
-    "platform": ["LINUX", "MAC"],
+    "platform": ["LINUX", "MAC", "WINDOWS"],
     "lifecycle": ["PRE-BUILD", "POST-BUILD"],
     "supportedStandards": ["CYCLONEDX", "SPDX", "PACKAGE_URL"],
     "cycloneDxVersion": ["CYCLONEDX_V1.7", "CYCLONEDX_V1.6", "CYCLONEDX_V1.5", "CYCLONEDX_V1.4", "CYCLONEDX_V1.3", "CYCLONEDX_V1.2"],
