@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "norxs Firmware Check",
+    "publisher": "norxs Technology LLC",
+    "description": "Browser-based check of firmware images and of CycloneDX or SPDX SBOMs in JSON. Lists components, known vulnerabilities and end-of-support dates, and saves a CycloneDX 1.6 SBOM with vulnerabilities and VEX. Files are not uploaded. No account needed.",
+    "website_url": "https://www.norxs.com/firmware-check",
+    "capabilities": [
+      "SBOM",
+      "VDR/VEX"
+    ],
+    "availability": [
+      "FREEMIUM"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "OUTDATED_COMPONENTS",
+      "SECURITY_VULNERABILITIES"
+    ],
+    "packaging": [
+      "APPLICATION"
+    ],
+    "lifecycle": [
+      "POST-BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "SPDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
