@@ -1,0 +1,28 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Cyber Resilience Act Directory SBOM Validator",
+    "publisher": "Cyber Resilience Act Directory",
+    "description": "Free browser-based validator for CycloneDX 1.4-1.6 and SPDX 2.2-2.3 JSON SBOMs. Checks schemas and completeness fields locally without uploading files.",
+    "website_url": "https://cyberresilienceactdirectory.com/tools/sbom-validator",
+    "capabilities": [
+      "SBOM"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "packaging": [
+      "APPLICATION"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "SPDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.4",
+      "CYCLONEDX_V1.5",
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
