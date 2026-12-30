@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Cenitia VEX Generator",
+    "publisher": "Inovasense s.r.o.",
+    "description": "Browser form for writing a VEX document by hand. Picks components from a CycloneDX SBOM and can link to them with BOM-Links. Also writes OpenVEX and CSAF. Nothing is uploaded.",
+    "website_url": "https://cenitia.com/tools/vex-generator",
+    "capabilities": [
+      "VDR/VEX"
+    ],
+    "availability": [
+      "FREEMIUM"
+    ],
+    "functions": [
+      "AUTHOR"
+    ],
+    "analysis": [],
+    "transform": [],
+    "packaging": [],
+    "library": [],
+    "platform": [],
+    "lifecycle": [
+      "POST-BUILD",
+      "OPERATIONS"
+    ],
+    "supportedStandards": [
+      "CPE",
+      "CYCLONEDX",
+      "PACKAGE_URL"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": []
+  }
+}
