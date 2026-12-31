@@ -1,0 +1,36 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "sbom-kr",
+    "publisher": "cheonan-agent",
+    "description": "Checks CycloneDX 1.6/1.7 and SPDX 2.3 JSON SBOMs locally in a browser or CLI. Compares findings across four review profiles, including CISA 2026 and Korean procurement examples, and drafts follow-up requests in Korean.",
+    "repository_url": "https://github.com/cheonan-agent/sbom-kr",
+    "website_url": "https://cheonan-agent.github.io/sbom-kr/",
+    "capabilities": [
+      "SBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "analysis": [
+      "POLICY_EVALUATION"
+    ],
+    "packaging": [
+      "APPLICATION",
+      "COMMAND_LINE_UTILITY"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "SPDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.7",
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
