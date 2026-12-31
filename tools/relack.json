@@ -1,0 +1,31 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "website_url": "https://relack.com",
+    "repository_url": "https://github.com/relack-security/relack-pqc-readiness",
+    "name": "Relack",
+    "publisher": "Relack",
+    "description": "Post-quantum TLS readiness (X25519MLKEM768) and CycloneDX 1.6 CBOM security posture platform with open-source PQC verification toolkit.",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "FREEMIUM"
+    ],
+    "functions": [
+      "ANALYSIS"
+    ],
+    "platform": [
+      "LINUX",
+      "WINDOWS"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ]
+  }
+}
