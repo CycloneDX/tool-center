@@ -9,7 +9,7 @@
     "website_url": "https://shorstophq.github.io/shorstop/",
     "capabilities": ["CBOM"],
     "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
-    "functions": ["ANALYSIS", "AUTHOR"],
+    "functions": ["ANALYSIS", "TRANSFORM"],
     "analysis": ["SECURITY_VULNERABILITIES", "POLICY_EVALUATION"],
     "packaging": ["COMMAND_LINE_UTILITY", "CONTAINER_IMAGE", "GITHUB_ACTION"],
     "platform": ["LINUX", "MAC", "WINDOWS"],
