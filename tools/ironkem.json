@@ -1,0 +1,28 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "IronKEM",
+    "publisher": "Black Kiln Labs",
+    "description": "Inspects the TLS certificate chain and negotiated TLS settings of an authorized public HTTPS endpoint and exports point-in-time evidence as CycloneDX 1.7 CBOM JSON. The export is free; a written remediation plan is optional.",
+    "website_url": "https://ironkem.com",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "FREEMIUM"
+    ],
+    "packaging": [
+      "APPLICATION"
+    ],
+    "lifecycle": [
+      "DISCOVERY"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.7"
+    ]
+  }
+}
