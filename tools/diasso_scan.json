@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "Diasso Scan",
+    "publisher": "Diasso",
+    "description": "Reads a repository's source and lists the AI vendors, models and AI packages the code uses, with file and line. Writes a CycloneDX 1.6 AI BOM with vendors as services, models as machine-learning-model components and the evidence for each.",
+    "repository_url": "https://github.com/diasso-dev/diasso-scan",
+    "website_url": "https://diasso.dev/",
+    "capabilities": [
+      "AI/ML-BOM",
+      "SAASBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "GITHUB_ACTION"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "PRE-BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX",
+      "PACKAGE_URL"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "PYTHON",
+      "JAVASCRIPT/TYPESCRIPT",
+      "GO",
+      "RUBY",
+      "RUST"
+    ]
+  }
+}
