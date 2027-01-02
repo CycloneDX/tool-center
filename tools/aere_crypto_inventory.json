@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "aere-crypto-inventory",
+    "publisher": "Aere Network",
+    "description": "Lists the cryptography a source tree uses, by static patterns, and marks what a quantum computer would break. Writes a CycloneDX 1.6 CBOM. Runs as a command line tool, a GitHub Action, or in a browser page where no file leaves the computer.",
+    "repository_url": "https://github.com/AereNetwork2800/aere-quantum",
+    "website_url": "https://aere.network/crypto-inventory",
+    "capabilities": [
+      "CBOM"
+    ],
+    "availability": [
+      "OPEN_SOURCE",
+      "OSI_APPROVED"
+    ],
+    "packaging": [
+      "COMMAND_LINE_UTILITY",
+      "GITHUB_ACTION",
+      "APPLICATION"
+    ],
+    "platform": [
+      "LINUX",
+      "MAC",
+      "WINDOWS"
+    ],
+    "lifecycle": [
+      "PRE-BUILD"
+    ],
+    "supportedStandards": [
+      "CYCLONEDX"
+    ],
+    "cycloneDxVersion": [
+      "CYCLONEDX_V1.6"
+    ],
+    "supportedLanguages": [
+      "GO",
+      "JAVA",
+      "JAVASCRIPT/TYPESCRIPT",
+      "KOTLIN",
+      "PYTHON",
+      "RUST",
+      "SWIFT"
+    ]
+  }
+}
